@@ -1,6 +1,6 @@
 [package]
 name = "libembroidery-sys"
-version = "0.1.2"
+version = "0.1.3"
 description = "Rust FFI bindings for libembroidery"
 readme = "README.md"
 license = "MIT"
